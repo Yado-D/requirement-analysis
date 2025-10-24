@@ -6,3 +6,13 @@ The Requirement Analysis Project focuses on crafting a comprehensive foundation 
 Why is Requirement Analysis Important?
 
 to know what things gave a priority in the system means must ,should,could, will be implemented for the system
+
+
+Key Activities in Requirement Analysis
+
+ The five key activities:
+    Requirement Gathering
+    Requirement Elicitation
+    Requirement Documentation
+    Requirement Analysis and Modeling
+    Requirement Validation.
